@@ -61,10 +61,13 @@ application to use their own key.
 
 ## Support
 
+For any questions about DTAM or the book examples, please contact
+Jean-Paul Renne at <jean-paul.renne@unil.ch>.
+
 Report package bugs in [DTAM Issues](https://github.com/jrenne/DTAM/issues).
 Please include a minimal reproducible example and the output of
 `sessionInfo()`.
 
-For questions about a book example, open an issue in
+To report a problem with a book example, open an issue in
 [MPRR_codes](https://github.com/jrenne/MPRR_codes/issues) and include the
 chapter and example number.
