@@ -11,3 +11,7 @@ data-raw/~$*.xlsx
 data-raw/Authorizations/
 data-raw/JSTdatasetR6.xlsx
 data-raw/LW_monthly.csv
+
+# Local maintainer records
+/RELEASE_CHECKLIST.md
+/DATA_PERMISSIONS.md

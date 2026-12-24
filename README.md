@@ -9,7 +9,7 @@ The executable book examples are available on the
 
 ## Installation
 
-Install the development version from GitHub:
+Install DTAM from GitHub:
 
 ```r
 install.packages("remotes")
@@ -59,13 +59,12 @@ Sys.setenv(FRED_API_KEY = "your-personal-key")
 FRED recommends a distinct key for each application and requires users of an
 application to use their own key.
 
-## Development status and support
+## Support
 
-DTAM is under active development and has not yet reached its first stable
-release. Please report reproducible software problems through
-[GitHub Issues](https://github.com/jrenne/DTAM/issues). Questions about the
-book's examples belong in the
-[`MPRR_codes` repository](https://github.com/jrenne/MPRR_codes/issues).
+Report package bugs in [DTAM Issues](https://github.com/jrenne/DTAM/issues).
+Please include a minimal reproducible example and the output of
+`sessionInfo()`.
 
-Before the first release, the remaining data-permission questions and the
-steps in [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md) will be resolved.
+For questions about a book example, open an issue in
+[MPRR_codes](https://github.com/jrenne/MPRR_codes/issues) and include the
+chapter and example number.
